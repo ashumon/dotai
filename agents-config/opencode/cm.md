@@ -2,7 +2,7 @@
 description: Creates a change management ticket in the Amplience CM Jira board from one or more GitHub PR URLs. Fetches PR metadata and diff, analyses changes, populates all CM fields, and creates the ticket after user confirmation.
 mode: subagent
 temperature: 0
-prompt_append: "file:///Users/ashumon/.ai/instructions/global-cm-ticket.instructions.md"
+prompt_append: "file:///Users/ashumon/ws/dotai/instructions/global-cm-ticket.instructions.md"
 permissions:
   bash: ask
   edit: deny

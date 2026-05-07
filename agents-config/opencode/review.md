@@ -3,6 +3,7 @@ name: review
 description: Reviews a GitHub PR given a URL. Fetches the diff via gh CLI and reviews it against FlintLab code review standards.
 mode: subagent
 temperature: 0
+prompt_append: "file:///Users/ashumon/ws/dotai/instructions/global-code-review.instructions.md"
 permissions:
   bash: ask
   edit: deny

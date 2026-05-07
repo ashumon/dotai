@@ -2,7 +2,7 @@
 description: Creates a Confluence release plan page from a Jira CM ticket. Optionally mirrors the structure of a previous release plan and drafts the new one based on the previous content. 
 mode: subagent
 temperature: 0
-# prompt_append: "file://~/.config/opencode/instructions/global-release-plan.instructions.md"
+prompt_append: "file:///Users/ashumon/ws/dotai/instructions/global-release-plan.instructions.md"
 permissions:
   bash: ask
   edit: deny
