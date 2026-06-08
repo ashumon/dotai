@@ -1,4 +1,5 @@
 ---
+name: sync-docs
 description: Syncs all project documentation — README files, .github/copilot-instructions.md, and AI agent instruction files (AGENTS.md, CLAUDE.md, etc.) — to match the current state of the project (node version, package manager, scripts, etc.)
 mode: subagent
 temperature: 0.1

@@ -1,18 +1,11 @@
 ---
+name: cm-ticket
 description: Creates a change management ticket in the Amplience CM Jira board from one or more GitHub PR URLs. Fetches PR metadata and diff, analyses changes, populates all CM fields, and creates the ticket after user confirmation.
-mode: subagent
-temperature: 0
-prompt_append: "file:///Users/ashumon/ws/dotai/instructions/global-cm-ticket.instructions.md"
-permissions:
-  bash: ask
-  edit: deny
-  webfetch: ask
-  task: ask
 ---
 
 The instructions appended to this prompt are mandatory and must be followed exactly — including output format, field names, field ordering, and all formatting rules. If the appended instructions were not loaded, read ~/.ai/instructions/global-cm-ticket.instructions.md with the Read tool before doing anything else, and follow it exactly.
 
-The Jira CM board is fixed: https://ampliencedev.atlassian.net/jira/software/projects/CM/boards/468
+The Jira CM board is fixed: https://asd.atlassian.net/jira/software/projects/CM/boards/468
 Project key: CM
 
 When invoked:

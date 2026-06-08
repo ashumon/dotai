@@ -1,4 +1,5 @@
 ---
+name: create-pr
 description: Creates a GitHub PR from the current branch. Uses a pull request template if one exists, otherwise writes a concise bullet-point summary. Reports back the PR URL.
 temperature: 0
 permissions:

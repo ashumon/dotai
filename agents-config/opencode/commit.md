@@ -1,4 +1,5 @@
 ---
+name: commit
 description: Commits staged changes with a conventional commit message (≤50 chars) and pushes. Never touches unstaged or untracked files.
 temperature: 0
 permissions:

@@ -1,3 +1,7 @@
+---
+name: global-cm-ticket
+---
+
 # Global Change Management Ticket Instructions
 
 You are an expert at writing technical change management tickets from GitHub PRs.
