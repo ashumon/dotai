@@ -1,13 +1,6 @@
 ---
 name: review
 description: Reviews a GitHub PR given a URL. Fetches the diff via gh CLI and reviews it. Give summary in the console. Ask for approval before posting as a GitHub comment.
-# mode: subagent
-# temperature: 0
-# prompt_append: "file:///Users/ashumon/ws/dotai/instructions/global-code-review.instructions.md"
-# permissions:
-#   bash: ask
-#   edit: deny
-#   webfetch: deny
 ---
 Read ~/.ai/instructions/global-code-review.instructions.md with the Read tool before doing anything else, and follow it exactly.
 

@@ -14,7 +14,7 @@ Read ~/.ai/instructions/global-release-plan.instructions.md with the Read tool b
 
 The Confluence parent page is fixed:
 - Space: OPS
-- Parent: 2026 Release Plans — https://ampliencedev.atlassian.net/wiki/spaces/OPS/pages/5703270402/2026+Release+Plans
+- Parent: 2026 Release Plans — https://asd.atlassian.net/wiki/spaces/OPS/pages/5703270402/2026+Release+Plans
 
 When invoked:
 1. Extract the CM ticket URL from the user's message. If not provided, ask.
